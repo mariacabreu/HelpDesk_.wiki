@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><h1 data-section-id="3odw5n" data-start="196" data-end="236">📘 Swiftdesk — Documentação do Sistema</h1>
 <h2 data-section-id="1xema8w" data-start="238" data-end="254">📌 Introdução</h2>
-<p data-start="256" data-end="531">O <strong data-start="258" data-end="271">Swiftdesk</strong> é um sistema que foi desenvolvido para dar o poder de gerenciar e auxiliar nos equipamentos de empresas, com respostas rápidas, classificação de prioridade e níveis, além de um plano de manutenção completo para ser o suporte essencial e necessário para todos.</p>
+<p data-start="256" data-end="531">O <strong data-start="258" data-end="271">Swiftdesk</strong> é uma startup de suporte a empresas criada por 3 desenvolvedores (João Santos, Maria Nascimento e Pedro Matias) com o objetivo em dar o poder de gerenciar e auxiliar nos equipamentos de empresas, com respostas rápidas, classificação de prioridade e níveis, além de um plano de manutenção completo para ser o suporte essencial e necessário para todos.</p>
 <hr data-start="533" data-end="536">
 <h2 data-section-id="1th50ai" data-start="538" data-end="561">⚙️ O Sistema Permite</h2>
 <ul data-start="563" data-end="797">
