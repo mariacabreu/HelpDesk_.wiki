@@ -1,16 +1,16 @@
 <html>
 <body>
 <!--StartFragment--><h2 data-section-id="ha3xsa" data-start="3272" data-end="3299">🔍 Manutenção por Nível</h2>
-<h3 data-section-id="1uf08bw" data-start="3301" data-end="3317">N1 — Triagem</h3>
+<h3 data-section-id="1uf08bw" data-start="3301" data-end="3317">N1 — Júnior</h3>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Tipos de Erros
---
-Erro ao abrir chamado
-Problemas de login
-Falhas simples
-Dúvidas do usuário
-Uso incorreto do sistema
-
+<h3> Tipos de Erros </h3>
+<ul>
+  <li>Erro ao abrir chamado</li>
+  <li>Problemas de login</li>
+  <li>Falhas simples</li>
+  <li>Dúvidas do usuário</li>
+  <li>Uso incorreto do sistema</li>
+</ul>
 </div></div>
 <p data-start="4043" data-end="4056"><strong data-start="4043" data-end="4056">Processo:</strong></p>
 <ul data-start="4057" data-end="4157">
@@ -35,14 +35,15 @@ Monitoramento</li></ul><!--EndFragment-->
 </html> 
 <html>
 <body>
-<!--StartFragment--><h3 data-section-id="1vp72bl" data-start="3573" data-end="3597">N2 — Suporte Técnico</h3>
+<!--StartFragment--><h3 data-section-id="1vp72bl" data-start="3573" data-end="3597">N2 — Pleno </h3>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Tipos de Erros
---
-Falha no upload (bug)
-Problemas no fluxo
-Lentidão
-Inconsistência de dados
+<p><strong>Tipos de Erros</strong></p>
+<ul>
+  <li>Falha no upload (bug)</li>
+  <li>Problemas no fluxo</li>
+  <li>Lentidão</li>
+  <li>Inconsistência de dados</li>
+</ul>
 
 </div></div>
 <p data-start="3727" data-end="3740"><strong data-start="3727" data-end="3740">Processo:</strong></p>
@@ -65,17 +66,17 @@ Retorno</li></ul><!--EndFragment-->
 </html> 
 <html>
 <body>
-<!--StartFragment--><h3 data-section-id="h3i0gn" data-start="3830" data-end="3852">N3 — Especialistas</h3>
+<!--StartFragment--><h3 data-section-id="h3i0gn" data-start="3830" data-end="3852">N3 —Sênior </h3>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Tipos de Erros
---
-Bugs críticos
-Falhas de arquitetura
-Problemas de performance
-Falhas de segurança
-Novas funcionalidades
-Erros no banco de dados
-
+<p><strong>Tipos de Erros</strong></p>
+<ul>
+  <li>Bugs críticos</li>
+  <li>Falhas de arquitetura</li>
+  <li>Problemas de performance</li>
+  <li>Falhas de segurança</li>
+  <li>Novas funcionalidades</li>
+  <li>Erros no banco de dados</li>
+</ul>
 </div></div>
 <p data-start="4043" data-end="4056"><strong data-start="4043" data-end="4056">Processo:</strong></p>
 <ul data-start="4057" data-end="4157">
@@ -99,23 +100,22 @@ Monitoramento</li></ul><!--EndFragment-->
 </body>
 </html> 
 
-🏗️ Arquitetura do Sistema
+## 🏗️ Arquitetura do Sistema
 
 | Camada | Descrição | Tecnologia Utilizada |
 |--------|----------|---------------------|
-| Frontend | Interface utilizada por usuários e técnicos que tem interação com o sistema (abertura de chamados, acompanhamento, entre outras funcionalidades). | View |
+| Frontend | Interface utilizada por usuários e técnicos que tem interação com o sistema (abertura de chamados, acompanhamento, entre outras funcionalidades). | NEXT |
 | Backend | Responsável pelas regras de negócio, processamento das requisições e controle do fluxo do sistema. | Python |
 | Banco de Dados | Responsável pelo armazenamento de dados como chamados, usuários, equipamentos e histórico. | MySQL |
-📌 Fonte: Própria (2026) 
+ 
 
-🔐 Controle de Acesso
+## 🔐 Controle de Acesso
 
 O sistema possui controle de acesso baseado no tipo de usuário, garantindo que cada perfil tenha permissões adequadas.
 
 | Tipo de Usuário | Permissões |
 |-----------------|-----------|
-| Cliente | - Abrir e acompanhar chamados<br>- Comentar<br>- Anexar imagens e vídeos<br>- Reabrir chamados<br>- Acessar histórico |
-| Técnico | - Atualizar status<br>- Registrar soluções<br>- Anexar evidências<br>- Responsável pelo atendimento |
-| Administrador | - Gerenciamento completo<br>- Controle de usuários<br>- Configurações do sistema<br>- Supervisão geral |
+| Técnico | - Abrir e acompanhar chamados<br>- Comentar<br>- Anexar imagens e vídeos<br>- Reabrir chamados<br>- Acessar histórico |
+| Administrador | - Atualizar status<br>- Registrar soluções<br>- Anexar evidências<br>- Gerenciamento completo<br>- Controle de usuários<br>- Configurações do sistema<br>- Supervisão geral  |
 
 Esse modelo garante maior segurança, organização e controle, evitando acessos indevidos e assegurando que cada usuário execute apenas as ações permitidas ao seu perfil.
