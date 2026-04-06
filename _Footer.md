@@ -2,40 +2,6 @@
 <img width="400" height="600" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/967b8412-6c20-4cef-a18d-243935a1fdef" />
 <html>
 <body>
-<!--StartFragment--><h2 data-section-id="ha3xsa" data-start="3272" data-end="3299">🔍 Atendimento por Nível</h2>
-<h3 data-section-id="1uf08bw" data-start="3301" data-end="3317">N1 — Triagem</h3>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Tipos de Erros
---
-Erro ao abrir chamado
-Problemas de login
-Falhas simples
-Dúvidas do usuário
-Uso incorreto do sistema
-
-</div></div>
-<p data-start="4043" data-end="4056"><strong data-start="4043" data-end="4056">Processo:</strong></p>
-<ul data-start="4057" data-end="4157">
-<li data-section-id="10uyhok" data-start="4057" data-end="4080">
-Análise aprofundada
-</li>
-<li data-section-id="1gh2pxk" data-start="4081" data-end="4097">
-Planejamento
-</li>
-<li data-section-id="p4yp46" data-start="4098" data-end="4117">
-Desenvolvimento
-</li>
-<li data-section-id="hz44zs" data-start="4118" data-end="4128">
-Testes
-</li>
-<li data-section-id="1efatsz" data-start="4129" data-end="4139">
-Deploy
-</li>
-<li data-section-id="1tktye0" data-start="4140" data-end="4157">
-Monitoramento
-</li>
-</ul>
-<hr data-start="4159" data-end="4162">
 <h2 data-section-id="ne3d97" data-start="4164" data-end="4190">🔄 Fluxo de Atendimento</h2>
 <p data-start="4192" data-end="4290">O fluxo de atendimento é como o sistema se comporta de acordo com a necessidade do chamado aberto.</p>
 <ul data-start="4292" data-end="4449">
