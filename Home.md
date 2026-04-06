@@ -47,23 +47,6 @@ Garantir rastreabilidade
 Aumentar a qualidade do serviço
 </li>
 </ul>
-<hr data-start="995" data-end="998">
-<h2 data-section-id="7dlmig" data-start="1000" data-end="1017">🚨 Prioridades</h2>
-<ul data-start="1019" data-end="1059">
-<li data-section-id="uyxyzf" data-start="1019" data-end="1028">
-Baixa
-</li>
-<li data-section-id="q9r5uo" data-start="1029" data-end="1038">
-Média
-</li>
-<li data-section-id="1w82x9s" data-start="1039" data-end="1047">
-Alta
-</li>
-<li data-section-id="1aq9nyj" data-start="1048" data-end="1059">
-Crítica
-</li>
-</ul>
-<hr data-start="1061" data-end="1064">
 <h2 data-section-id="hnhi53" data-start="1066" data-end="1093">🧩 Níveis de Atendimento</h2>
 <ul data-start="1095" data-end="1183">
 <li data-section-id="1irrvi" data-start="1095" data-end="1119">
