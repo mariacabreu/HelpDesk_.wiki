@@ -112,12 +112,21 @@ Histórico de manutenção
 <hr data-start="1443" data-end="1446">
 <h2 data-section-id="46bzam" data-start="1448" data-end="1464">📏 Normas ISO</h2>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Norma | Descrição | Aplicação no Sistema
--- | -- | --
-ISO/IEC 12207 | Define o ciclo de vida do software | Estrutura o desenvolvimento, operação e manutenção do sistema
-ISO/IEC 14764 | Trata da manutenção de software | Base para o plano de manutenção (corretiva, adaptativa, evolutiva e preventiva)
-ISO/IEC 9126 | Define a qualidade do software | Garante funcionalidade, confiabilidade, usabilidade e eficiência
-ISO/IEC 20000 | Gestão de serviços de TI | Organização no atendimento e qualidade dos serviços prestados
+
+<html>
+<body>
+
+ISO/IEC 12207-> Define o ciclo de vida do software-> Estrutura o desenvolvimento, operação e manutenção do sistema;
+
+ISO/IEC 14764-> Trata da manutenção de software-> Base para o plano de manutenção (corretiva, adaptativa, evolutiva e preventiva);
+
+ISO/IEC 9126 -> Define a qualidade do software -> Garante funcionalidade, confiabilidade, usabilidade e eficiência;
+
+ISO/IEC 20000 -> Gestão de serviços de TI -> Organização no atendimento e qualidade dos serviços prestados;
+
+</body>
+</body>
+</html>
 
 </div></div>
 <p data-start="4909" data-end="4933">📌 Fonte: Própria (2026)</p>
