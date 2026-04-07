@@ -146,7 +146,7 @@ Maior confiabilidade para usuários
 
 | Tipos de Erros                                                                 | Processo                                                                                  |
 |------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| - Erro ao abrir chamado <br> - Problemas de login <br> - Falhas simples <br> - Dúvidas do usuário <br> - Uso incorreto do sistema | - Análise aprofundada <br> - Planejamento <br> - Desenvolvimento <br> - Testes <br> - Deploy <br> - Monitoramento |
+| - Erro ao abrir chamado <br> - Problemas de login <br> - Falhas simples <br> - Dúvidas do usuário <br> - Uso incorreto do sistema | - Análise aprofundada <br> - Planejamento <br> - Desenvolvimento <br> - Testes <br> - <br> - Monitoramento |
 
 ---
 
