@@ -53,10 +53,10 @@ Aumentar a qualidade do serviço
 <strong data-start="1097" data-end="1109">Nível 1:</strong> Baixo 🟡
 </li>
 <li data-section-id="14pfjzn" data-start="1120" data-end="1152">
-<strong data-start="1122" data-end="1134">Nível 2:</strong> Moderado 🟠
+<strong data-start="1122" data-end="1134">Nível 2:</strong> Médio 🟠
 </li>
 <li data-section-id="1gpm9et" data-start="1153" data-end="1183">
-<strong data-start="1155" data-end="1167">Nível 3:</strong> Crítico 🔴</li>
+<strong data-start="1155" data-end="1167">Nível 3:</strong> Alto 🔴</li>
 </ul>
 <hr data-start="1185" data-end="1188">
 <h2 data-section-id="ikl6z4" data-start="1190" data-end="1205">📊 Histórico</h2>
