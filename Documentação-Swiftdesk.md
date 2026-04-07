@@ -146,7 +146,7 @@ Maior confiabilidade para usuários
 
 | Tipos de Erros                                                                 | Processo                                                                                  |
 |------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| - Erro ao abrir chamado <br> - Problemas de login <br> - Falhas simples <br> - Dúvidas do usuário <br> - Uso incorreto do sistema | - Análise aprofundada <br> - Planejamento <br> - Desenvolvimento <br> - Testes <br> - Monitoramento |
+| - Erro ao abrir chamado <br> - Problemas de login <br> - Falhas simples <br> - Dúvidas do usuário <br> - Equipamentos danificados | - Análise aprofundada <br> - Planejamento <br> - Desenvolvimento <br> - Monitoramento |
 
 ---
 
@@ -173,7 +173,7 @@ Maior confiabilidade para usuários
 
 | Camada | Descrição | Tecnologia Utilizada |
 |--------|----------|---------------------|
-| Frontend | Interface utilizada por usuários e técnicos que tem interação com o sistema (abertura de chamados, acompanhamento, entre outras funcionalidades). | NEXT |
+| Frontend | Interface utilizada por usuários e técnicos que tem interação com o sistema (abertura de chamados, acompanhamento, entre outras funcionalidades). | Next.js |
 | Backend | Responsável pelas regras de negócio, processamento das requisições e controle do fluxo do sistema. | Python |
 | Banco de Dados | Responsável pelo armazenamento de dados como chamados, usuários, equipamentos e histórico. | MySQL |
 </body>
@@ -188,7 +188,7 @@ O sistema possui controle de acesso baseado no tipo de usuário, garantindo que 
 
 | Tipo de Usuário | Permissões |
 |-----------------|-----------|
-| Técnico | - Abrir e acompanhar chamados<br>- Comentar<br>- Anexar imagens e vídeos<br>- Reabrir chamados<br>- Acessar histórico |
+| Técnico | - Abrir e acompanhar chamados<br>- Comentar<br>- Anexar imagens <br>- Reabrir chamados<br>- Acessar histórico |
 | Administrador | - Atualizar status<br>- Registrar soluções<br>- Anexar evidências<br>- Gerenciamento completo<br>- Controle de usuários<br>- Configurações do sistema<br>- Supervisão geral  |
 
 Esse modelo garante maior segurança, organização e controle, evitando acessos indevidos e assegurando que cada usuário execute apenas as ações permitidas ao seu perfil. 
@@ -247,13 +247,12 @@ Encerramento
 |------|----------|
 | RF01 | O sistema deve permitir a abertura de chamados pelos usuários. |
 | RF02 | O sistema deve registrar e armazenar os dados do chamado aberto. |
-| RF03 | O sistema deve encaminhar automaticamente o chamado para o Nível 1 (Triagem). |
-| RF04 | O sistema deve permitir que o Nível 1 classifique o chamado como erro simples, dúvida ou problema técnico. |
+| RF03 | O sistema deve permitir que o Nível 1 classifique o chamado como erro simples, dúvida ou problema técnico. |
 | RF05 | O sistema deve permitir que chamados simples ou dúvidas sejam resolvidos diretamente no Nível 1. |
-| RF06 | O sistema deve permitir o encaminhamento de chamados não resolvidos para o Nível 2. |
+| RF06 | O sistema deve permitir o encaminhamento de chamados escalonados de N1 para o N2. |
 | RF07 | O sistema deve permitir que o Nível 2 analise problemas técnicos de média complexidade. |
-| RF08 | O sistema deve permitir que o Nível 2 realize a correção de problemas quando possível. |
-| RF09 | O sistema deve permitir o encaminhamento de chamados para o Nível 3 em caso de erro crítico ou estrutural. |
+| RF08 | O sistema deve permitir que o Nível 2 realize a correção de problemas conforme seu nível. |
+| RF09 | O sistema deve permitir o escalonamento de chamados para o Nível 3 em caso de erro crítico ou estrutural. |
 | RF10 | O sistema deve permitir que o Nível 3 realize análise aprofundada do problema. |
 | RF11 | O sistema deve permitir o desenvolvimento ou correção de soluções no Nível 3. |
 | RF12 | O sistema deve permitir a execução de testes após a correção ou desenvolvimento. |
